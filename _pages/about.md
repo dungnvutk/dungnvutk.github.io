@@ -7,8 +7,8 @@ layout: null
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Viet Nguyen, Ph.D. — AI and Computer Vision Engineer specializing in medical imaging, 3D vision, orthopedic biomechanics, and real-time systems." />
-  <title>Viet Nguyen, Ph.D. | AI & Computer Vision</title>
+  <meta name="description" content="Viet Nguyen, Ph.D. — AI and Computer Vision Engineer and postdoctoral researcher specializing in medical imaging, 3D vision, digital twins, and computational decision support." />
+  <title>Viet Nguyen, Ph.D. | AI, Computer Vision &amp; Computational Modeling</title>
   <style>
     :root {
       --bg: #08111f;
@@ -130,18 +130,18 @@ layout: null
     <header class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">AI · Computer Vision · Medical Imaging</div>
-          <h1>Viet Nguyen, Ph.D.<span>Building intelligent systems for medical imaging, 3D vision, and biomechanical analysis.</span></h1>
-          <p class="lead">AI and computer vision engineer with a research-to-production background spanning deep learning, geometric computer vision, 2D–3D registration, 3D reconstruction, orthopedic imaging, GPU computing, and high-performance scientific software.</p>
+          <div class="eyebrow">AI · Computer Vision · Digital Twins</div>
+          <h1>Viet Nguyen, Ph.D.<span>Building intelligent systems for healthcare, 3D vision, and computational decision support.</span></h1>
+          <p class="lead">AI and computer vision engineer with a Ph.D. in biomedical engineering and experience spanning medical imaging, geometric computer vision, 3D reconstruction, and high-performance scientific software. My current research extends these foundations into digital twins, simulation, optimization, and learning-based decision support for healthcare systems.</p>
           <div class="actions">
             <a class="btn primary" href="#work">View selected work</a>
-            <a class="btn" href="https://github.com/dungnvutk" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+            <a class="btn" href="#experience">View experience</a>
           </div>
         </div>
         <aside class="profile-card" aria-label="Professional summary">
           <div class="initials">VN</div>
           <h2>Research + Applied Engineering</h2>
-          <p>Focused on clinically relevant AI, computer vision, real-time imaging systems, and patient-specific computational methods.</p>
+          <p>Postdoctoral research fellow focused on computational modeling and AI for healthcare, with a background in medical computer vision and geometric methods.</p>
           <div class="mini-stats">
             <div class="stat"><strong>25 FPS</strong><span>real-time fluoroscopic tracking pipeline</span></div>
             <div class="stat"><strong>11k+</strong><span>radiographs used in deep-learning workflows</span></div>
@@ -156,22 +156,29 @@ layout: null
       <div class="wrap">
         <div class="section-head">
           <h2>What I work on</h2>
-          <p>I develop computational methods that connect AI research, geometry, biomechanics, and deployable engineering systems.</p>
+          <p>I develop computational methods that connect AI research, geometry, biomechanics, simulation, and practical engineering systems.</p>
         </div>
         <div class="grid-3">
           <article class="card"><div class="icon">◫</div><h3>Medical Computer Vision</h3><p>Segmentation, detection, pose estimation, radiographic image analysis, and fluoroscopic tracking for orthopedic applications.</p></article>
           <article class="card"><div class="icon">◇</div><h3>3D Vision & Geometry</h3><p>2D–3D registration, projective geometry, multiview reasoning, rigid transformations, CAD alignment, and 3D reconstruction.</p></article>
-          <article class="card"><div class="icon">⌁</div><h3>Scientific Systems</h3><p>High-performance C++/Python software, GPU computing, optimization, simulation, kinematics, and real-time research pipelines.</p></article>
+          <article class="card"><div class="icon">⌁</div><h3>Digital Twins & Decision Support</h3><p>Simulation, mathematical optimization, adaptive decision-making, and computational modeling for complex healthcare systems.</p></article>
+          <article class="card"><div class="icon">◎</div><h3>Scientific Software</h3><p>High-performance C++ and Python, GPU computing, numerical methods, and reproducible research workflows.</p></article>
+          <article class="card"><div class="icon">↗</div><h3>Data Analytics & Modeling</h3><p>Spatiotemporal data analysis, visualization, and quantitative evaluation of complex system behavior.</p></article>
+          <article class="card"><div class="icon">◈</div><h3>Privacy-Aware Vision</h3><p>Evaluation of computer vision methods for visual de-identification and responsible handling of sensitive imagery.</p></article>
         </div>
       </div>
     </section>
 
     <section id="experience">
       <div class="wrap">
-        <div class="section-head"><h2>Experience</h2><p>A progression from physics-based simulation to machine learning, biomedical engineering, and translational medical AI.</p></div>
+        <div class="section-head"><h2>Experience</h2><p>A progression from physics-based simulation to medical AI, geometric computer vision, and computational decision support.</p></div>
         <div class="timeline">
           <article class="role">
-            <div class="date">2023 — Present</div>
+            <div class="date">2026 — Present</div>
+            <div><h3>Postdoctoral Research Fellow (ORISE)</h3><div class="org">U.S. Army Institute of Surgical Research</div><ul><li>Conduct research on computational modeling, simulation, and digital twins for healthcare applications.</li><li>Explore optimization and machine learning for adaptive decision support under uncertainty.</li><li>Develop research software and reproducible evaluation workflows in Python and C++.</li></ul></div>
+          </article>
+          <article class="role">
+            <div class="date">2023 — 2026</div>
             <div><h3>Lead AI/ML Engineer</h3><div class="org">Orthopaedic Innovation Technology Center</div><ul><li>Developed real-time 3D CAD overlay and implant-tracking pipelines for fluoroscopic orthopedic imaging.</li><li>Built deep-learning workflows using modern segmentation and instance-segmentation architectures across 11,000+ postoperative radiographs.</li><li>Developed 6-DOF implant pose-estimation and patient-specific kinematic methods for orthopedic analysis.</li></ul></div>
           </article>
           <article class="role">
@@ -192,8 +199,12 @@ layout: null
 
     <section id="work">
       <div class="wrap">
-        <div class="section-head"><h2>Selected work</h2><p>Representative projects selected to communicate technical depth without exposing proprietary source code or private employer information.</p></div>
+        <div class="section-head"><h2>Selected work</h2><p>Representative research and engineering work, described at a high level.</p></div>
         <div class="project-grid">
+          <article class="card project"><div class="kicker">Computational modeling</div><h3>Digital Twins for Healthcare Systems</h3><p>Research software for representing complex healthcare workflows, exploring alternative scenarios, and evaluating system-level decisions through simulation.</p><div class="metrics"><span class="pill">Digital twins</span><span class="pill">Discrete-event simulation</span><span class="pill">Python</span><span class="pill">C++</span></div></article>
+          <article class="card project"><div class="kicker">Decision intelligence</div><h3>Adaptive Optimization & Learning</h3><p>Exploration of mathematical optimization and reinforcement learning for decision-making under uncertainty, supported by comparative simulation and reproducible experiments.</p><div class="metrics"><span class="pill">Optimization</span><span class="pill">Reinforcement learning</span><span class="pill">Algorithm evaluation</span></div></article>
+          <article class="card project"><div class="kicker">Data science</div><h3>Spatiotemporal Data Analysis</h3><p>Computational workflows for analyzing movement patterns and temporal relationships, with visualization and quantitative methods to support research interpretation.</p><div class="metrics"><span class="pill">Time-series analysis</span><span class="pill">Geospatial analytics</span><span class="pill">Visualization</span></div></article>
+          <article class="card project"><div class="kicker">Responsible AI</div><h3>Privacy-Aware Computer Vision</h3><p>Evaluation of visual de-identification methods to support responsible research workflows involving sensitive imagery.</p><div class="metrics"><span class="pill">Computer vision</span><span class="pill">Model evaluation</span><span class="pill">Data privacy</span></div></article>
           <article class="card project"><div class="kicker">Real-time vision</div><h3>Fluoroscopic 3D CAD Overlay</h3><p>End-to-end pipeline for aligning and tracking orthopedic implant CAD geometry on fluoroscopic imagery, combining learned vision components with geometric optimization.</p><div class="metrics"><span class="pill">25 FPS</span><span class="pill">Python</span><span class="pill">PyTorch</span><span class="pill">MATLAB</span><span class="pill">C++</span></div></article>
           <article class="card project"><div class="kicker">Medical AI</div><h3>Automated Orthopedic Image Analysis</h3><p>Deep-learning pipelines for segmentation and structure identification on postoperative radiographs, using architectures including MedSAM, nnU-Net, and YOLACT.</p><div class="metrics"><span class="pill">11,000+ images</span><span class="pill">92% mAP</span><span class="pill">Segmentation</span><span class="pill">Detection</span></div></article>
           <article class="card project"><div class="kicker">3D reconstruction</div><h3>Patient-Specific Implant Reconstruction</h3><p>Non-rigid registration and numerical optimization framework for reconstructing orthopedic implant geometry from sparse radiographic measurements.</p><div class="metrics"><span class="pill">0.52 mm accuracy</span><span class="pill">Optimization</span><span class="pill">3D geometry</span></div></article>
@@ -204,9 +215,9 @@ layout: null
 
     <section id="skills">
       <div class="wrap">
-        <div class="section-head"><h2>Technical toolkit</h2><p>A cross-disciplinary stack covering machine learning, geometric vision, numerical computing, and real-time engineering.</p></div>
+        <div class="section-head"><h2>Technical toolkit</h2><p>A cross-disciplinary stack covering machine learning, geometric vision, numerical computing, simulation, and real-time engineering.</p></div>
         <div class="skills">
-          <span class="skill">Python</span><span class="skill">C++</span><span class="skill">MATLAB</span><span class="skill">PyTorch</span><span class="skill">OpenCV</span><span class="skill">CUDA</span><span class="skill">OpenGL</span><span class="skill">VTK</span><span class="skill">Deep Learning</span><span class="skill">Medical Image Analysis</span><span class="skill">Segmentation</span><span class="skill">Pose Estimation</span><span class="skill">2D–3D Registration</span><span class="skill">3D Reconstruction</span><span class="skill">Projective Geometry</span><span class="skill">Numerical Optimization</span><span class="skill">Rigid-Body Dynamics</span><span class="skill">GPU Computing</span><span class="skill">Real-Time Systems</span><span class="skill">Signal Processing</span>
+          <span class="skill">Python</span><span class="skill">C++</span><span class="skill">MATLAB</span><span class="skill">PyTorch</span><span class="skill">OpenCV</span><span class="skill">CUDA</span><span class="skill">OpenGL</span><span class="skill">VTK</span><span class="skill">Deep Learning</span><span class="skill">Medical Image Analysis</span><span class="skill">Segmentation</span><span class="skill">Pose Estimation</span><span class="skill">2D–3D Registration</span><span class="skill">3D Reconstruction</span><span class="skill">Projective Geometry</span><span class="skill">Numerical Optimization</span><span class="skill">Rigid-Body Dynamics</span><span class="skill">GPU Computing</span><span class="skill">Real-Time Systems</span><span class="skill">Signal Processing</span><span class="skill">Digital Twins</span><span class="skill">Discrete-Event Simulation</span><span class="skill">Mathematical Optimization</span><span class="skill">Reinforcement Learning</span><span class="skill">Geospatial Analysis</span><span class="skill">Experiment Design &amp; Evaluation</span>
         </div>
       </div>
     </section>
@@ -227,7 +238,7 @@ layout: null
   <footer>
     <div class="wrap row">
       <div>© 2026 Viet Nguyen, Ph.D.</div>
-      <a href="https://github.com/dungnvutk" target="_blank" rel="noreferrer">github.com/dungnvutk ↗</a>
+      <a href="#top">Back to top</a>
     </div>
   </footer>
 </body>
