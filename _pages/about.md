@@ -11,16 +11,17 @@ layout: null
   <title>Viet Nguyen, Ph.D. | AI, Computer Vision &amp; Computational Modeling</title>
   <style>
     :root {
-      --bg: #08111f;
-      --panel: #0f1b2d;
-      --panel-2: #132238;
-      --text: #eef4ff;
-      --muted: #a9b8ce;
-      --line: rgba(255,255,255,.10);
-      --accent: #62d0ff;
-      --accent-2: #8b7cff;
-      --good: #6de0b3;
-      --shadow: 0 18px 50px rgba(0,0,0,.25);
+      color-scheme: light;
+      --bg: #f7f9fc;
+      --panel: #ffffff;
+      --panel-2: #eef3f9;
+      --text: #172b46;
+      --muted: #475569;
+      --line: #d9e2ec;
+      --accent: #1d4ed8;
+      --accent-2: #5b21b6;
+      --good: #047857;
+      --shadow: 0 18px 50px rgba(30,58,90,.10);
       --radius: 20px;
       --max: 1120px;
     }
@@ -31,17 +32,19 @@ layout: null
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at 12% 6%, rgba(98,208,255,.14), transparent 29%),
-        radial-gradient(circle at 92% 4%, rgba(139,124,255,.16), transparent 31%),
+        radial-gradient(circle at 12% 6%, rgba(37,99,235,.07), transparent 29%),
+        radial-gradient(circle at 92% 4%, rgba(109,40,217,.06), transparent 31%),
         var(--bg);
       line-height: 1.65;
     }
     a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    section { scroll-margin-top: 68px; }
     .wrap { width: min(calc(100% - 36px), var(--max)); margin: 0 auto; }
     nav {
       position: sticky; top: 0; z-index: 20;
       backdrop-filter: blur(16px);
-      background: rgba(8,17,31,.76);
+      background: rgba(255,255,255,.94);
       border-bottom: 1px solid var(--line);
     }
     .nav-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
@@ -53,17 +56,17 @@ layout: null
     .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .15em; font-size: .8rem; font-weight: 800; }
     h1 { margin: 12px 0 20px; font-size: clamp(3rem, 7vw, 6.2rem); line-height: .95; letter-spacing: -.065em; }
     h1 span { display: block; color: var(--muted); font-size: .48em; letter-spacing: -.04em; margin-top: 18px; line-height: 1.12; }
-    .lead { max-width: 760px; color: #cfdaea; font-size: clamp(1.05rem, 2vw, 1.24rem); }
+    .lead { max-width: 760px; color: #334155; font-size: clamp(1.05rem, 2vw, 1.24rem); }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 18px; border-radius: 12px; font-weight: 750; border: 1px solid var(--line); background: rgba(255,255,255,.04); transition: .2s ease; }
-    .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #06101d; border: none; }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0,0,0,.22); }
-    .profile-card { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.025)); box-shadow: var(--shadow); }
-    .initials { width: 88px; height: 88px; border-radius: 24px; display: grid; place-items: center; font-size: 1.8rem; font-weight: 900; color: #07111f; background: linear-gradient(135deg, var(--accent), var(--good)); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 18px; border-radius: 12px; font-weight: 750; border: 1px solid var(--line); background: var(--panel); transition: .2s ease; }
+    .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #ffffff; border: none; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(30,58,90,.14); }
+    .profile-card { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow); }
+    .initials { width: 88px; height: 88px; border-radius: 24px; display: grid; place-items: center; font-size: 1.8rem; font-weight: 900; color: #ffffff; background: linear-gradient(135deg, var(--accent), var(--good)); }
     .profile-card h2 { margin: 22px 0 4px; font-size: 1.35rem; }
     .profile-card p { color: var(--muted); margin: 0; }
     .mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
-    .stat { border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: rgba(255,255,255,.025); }
+    .stat { border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: var(--panel-2); }
     .stat strong { display: block; font-size: 1.35rem; }
     .stat span { color: var(--muted); font-size: .82rem; }
     section { padding: 82px 0; }
@@ -71,26 +74,26 @@ layout: null
     .section-head h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.045em; margin: 0; }
     .section-head p { margin: 0; color: var(--muted); max-width: 620px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .card { border: 1px solid var(--line); border-radius: var(--radius); background: rgba(255,255,255,.035); padding: 24px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 24px; }
     .card h3 { margin: 10px 0 8px; font-size: 1.18rem; }
     .card p { color: var(--muted); margin: 0; }
     .icon { font-size: 1.35rem; }
     .timeline { display: grid; gap: 18px; }
-    .role { display: grid; grid-template-columns: 190px 1fr; gap: 24px; padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(255,255,255,.03); }
+    .role { display: grid; grid-template-columns: 190px 1fr; gap: 24px; padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
     .role .date { color: var(--accent); font-weight: 750; }
     .role h3 { margin: 0 0 4px; font-size: 1.25rem; }
-    .role .org { color: #cad6e6; font-weight: 650; margin-bottom: 12px; }
+    .role .org { color: #334155; font-weight: 650; margin-bottom: 12px; }
     .role ul { padding-left: 18px; margin: 0; color: var(--muted); }
     .role li + li { margin-top: 7px; }
     .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .project { position: relative; overflow: hidden; min-height: 260px; }
-    .project::after { content: ""; position: absolute; width: 150px; height: 150px; border-radius: 50%; filter: blur(45px); background: rgba(98,208,255,.14); right: -35px; bottom: -45px; }
+    .project::after { content: ""; position: absolute; width: 150px; height: 150px; border-radius: 50%; filter: blur(45px); background: rgba(37,99,235,.07); right: -35px; bottom: -45px; }
     .kicker { color: var(--good); font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
     .project h3 { font-size: 1.45rem; margin: 10px 0 10px; }
     .metrics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-    .pill { border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-size: .82rem; color: #cad6e6; background: rgba(255,255,255,.025); }
+    .pill { border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; font-size: .82rem; color: #334155; background: var(--panel-2); }
     .skills { display: flex; flex-wrap: wrap; gap: 10px; }
-    .skill { padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: rgba(255,255,255,.04); color: #d8e3f1; }
+    .skill { padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: #334155; }
     .edu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .degree { color: var(--accent); font-weight: 750; }
     .school { font-size: 1.1rem; font-weight: 800; margin: 7px 0 5px; }
